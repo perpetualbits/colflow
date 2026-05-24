@@ -1,0 +1,22 @@
+[package]
+name = "colflow"
+version = "0.1.0"
+edition = "2021"
+description = "Reflow line-oriented text into multiple visual columns for ultrawide terminals"
+authors = ["Roland Nagtegaal"]
+
+[[bin]]
+name = "colflow"
+path = "src/main.rs"
+
+[lib]
+name = "colflow"
+path = "src/lib.rs"
+
+[dependencies]
+clap = { version = "4", features = ["derive"] }
+unicode-width = "0.1"
+anyhow = "1"
+
+[dev-dependencies]
+# No extra dev deps needed; integration tests use std::process::Command
